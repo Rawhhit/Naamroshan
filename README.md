@@ -14,3 +14,9 @@ explain why, and fix it, with real answers as proof.
 1. Show, don't tell: real AI answers, never just a score.
 2. Honest about limits: ranges, not fake precision.
 3. Nothing client-facing or public goes out without founder approval.
+
+## Brand kit
+`brand/` — open `brand/index.html` for the visual kit (logo, colour, type, components, motion, social templates, voice). Short version: `brand/BRAND.md`. Tokens: `brand/tokens.css`.
+
+## Research
+`reports/AI visibility competitors India.md` — competitor landscape, December 2026 (notes in `research_notes/`). Prices are from search summaries; verify on vendor pages before using in sales material.
